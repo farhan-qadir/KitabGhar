@@ -59,7 +59,7 @@ class EditProfileActivity : AppCompatActivity() {
         profileImageView = findViewById(R.id.profileImageView)
         changePhotoButton = findViewById(R.id.changePhotoButton)
         updateButton = findViewById(R.id.updateButton)
-
+        //edit profile
         val user = databaseHelper.getUserById(userId)
         if (user != null) {
             nameEditText.setText(user.name)
