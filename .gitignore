@@ -1,0 +1,43 @@
+# Gradle
+.gradle/
+build/
+*.apk
+*.ap_
+
+# Android Studio
+.idea/
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# IntelliJ
+*.iml
+*.iws
+*.ipr
+out/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local properties
+local.properties
+
+# Compiled files
+*.class
+*.jar
+*.war
+*.aar
+
+# Generated files
+gen/
+bin/
+
+# Kotlin
+.kotlin/
+
+# VSCode
+.vscode/
